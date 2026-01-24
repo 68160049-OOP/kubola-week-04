@@ -6,7 +6,7 @@ import java.awt.event.ActionListener;
 public class Lab4_1 {
     public static void main(String[] args) {
         JFrame f = new JFrame();
-        f.setTitle("Hello Program Arituch Mekhora 68160049 n70");
+        f.setTitle("Hello Program Arituch Mekhora 68160049 n77");
         f.setSize(500, 300);
         f.setLayout(new FlowLayout());
 
